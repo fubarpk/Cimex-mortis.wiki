@@ -2,9 +2,11 @@
 ### Todo:
  [v] Have something playable within jam deadline
 
- [ ] Creates branch(right word?) for jam version
+ [v] Creates branch for jam version. (New branch hosted by Janbo)
 
- [ ] Decide on a future path for the game`
+ [  ] Decide on a future path for the game
+
+ [  ] Get started
 
 ### Various general features and fixes:
 [ ] green light under bot (I (kasper) forgot this one)
